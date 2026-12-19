@@ -1,0 +1,47 @@
+{
+ "fork_block": {
+  "number": 26654955,
+  "hash": "0x77a50ee38c720a82d842edf03a90f96a2e5a313cd42ad2681fc6eb9cc61e819a",
+  "timestamp": 1797569423
+ },
+ "settle_block": {
+  "number": 26452039,
+  "hash": "0x0ad166ac1b6dd64c9f3e77d04b6e4a423562c981d410677eafb5d23ab7471b3a",
+  "timestamp": 1795126295
+ },
+ "escrow_impl": {
+  "addr": "0x94CA742C8ea23D2B1D50E6b27699D2d83dF2d965",
+  "bytes": 5223,
+  "keccak": "0x458b66e01bdc0bb672dbce255668e2198d0485c458078e6af3c35473e5b55b1f"
+ },
+ "vault_impl": {
+  "addr": "0x537D75f9f9BFee1F39dCBdf005A20663E892a88e",
+  "bytes": 12696,
+  "keccak": "0x4eb859686de81dbfa1531f784c3d1f0db8a260af825f5f2969cccffa2f14d96d"
+ },
+ "core_impl": {
+  "addr": "0xc32dc244B38da84a3fCf7fd2486Ec2dE58077753",
+  "bytes": 15771,
+  "keccak": "0x1104aa50cd64768781b1675ca29ec2272800b85dd884e0d11b6d094d4042b948"
+ },
+ "lifecycle": {
+  "addr": "0x093702D70e62Bc90075ad363C6979Ae2D246080C",
+  "bytes": 19544,
+  "keccak": "0x3500633ef07c6bc423d629993986383d28cc0bede331d92b01c38a9affeb7654"
+ },
+ "escrow_proxy": {
+  "addr": "0xd65538aEf5d13068a34Ab22FB9519889fe164C28",
+  "bytes": 163,
+  "keccak": "0xc0ebfeaf415d512a28425e283685600e6ae929587a31287909c67b93a21d77a3"
+ },
+ "core_proxy": {
+  "addr": "0xDEF157b807e372a86728F6C28c93fc851A01e4ca",
+  "bytes": 163,
+  "keccak": "0xc0ebfeaf415d512a28425e283685600e6ae929587a31287909c67b93a21d77a3"
+ },
+ "vault": {
+  "addr": "0xd1c832c2d565D00243ec36B2fB8AFd0889d59335",
+  "bytes": 283,
+  "keccak": "0x7687f8126020f91e11df6d5a1a7621158e94a454b0882207f413b6e21b1e34dd"
+ }
+}

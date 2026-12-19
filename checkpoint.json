@@ -1,0 +1,64 @@
+{
+ "intent": 8225,
+ "finding": {
+  "id": 199,
+  "node_id": 8206,
+  "name": "CLAIMS_PAUSED bypassed by UFarmEscrow.withdraw of settled redeem credits"
+ },
+ "verdict": "WORKS ON MAINNET",
+ "fork_block": 26654955,
+ "fork_block_hash": "0x77a50ee38c720a82d842edf03a90f96a2e5a313cd42ad2681fc6eb9cc61e819a",
+ "fork_block_ts": 1797569423,
+ "chain_id": 1,
+ "addresses": {
+  "UFarmCore_proxy": "0xDEF157b807e372a86728F6C28c93fc851A01e4ca",
+  "UFarmCore_impl": "0xc32dc244B38da84a3fCf7fd2486Ec2dE58077753",
+  "UFarmEscrow_proxy": "0xd65538aEf5d13068a34Ab22FB9519889fe164C28",
+  "UFarmEscrow_impl": "0x94CA742C8ea23D2B1D50E6b27699D2d83dF2d965",
+  "UFarmVault_beacon": "0xD115997225fcC934414E584d7F58fde11325aA21",
+  "UFarmVault_impl": "0x537D75f9f9BFee1F39dCBdf005A20663E892a88e",
+  "VaultLifecycleModule": "0x093702D70e62Bc90075ad363C6979Ae2D246080C",
+  "USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "USDT": "0xdAC17F958D2ee523a2206206994597C13D831ec7"
+ },
+ "primary_candidate": {
+  "vault": "0xd1c832c2d565D00243ec36B2fB8AFd0889d59335",
+  "beneficiary": "0xE53A646A7AEf9A2247f22CB9FE7FafBA34a7b954",
+  "asset": "USDC",
+  "claimableRedeemRequest_shares": "72142307523464691",
+  "escrow_ledger_amount": 69473,
+  "escrow_ledger_lockedTill": 0,
+  "RedeemSettled_tx": "0xac518aa640171b9e67ca742c7792daba832f73563b582d28ce3e4968e67107ef",
+  "RedeemSettled_block": 26452039,
+  "RedeemSettled_block_hash": "0x0ad166ac1b6dd64c9f3e77d04b6e4a423562c981d410677eafb5d23ab7471b3a",
+  "RedeemSettled_assets": 69473,
+  "RedeemSettled_shares": "72142307523464691"
+ },
+ "secondary_candidate": {
+  "vault": "0x406A69A47575ccf29444B7ff84d0189DeCbaA924",
+  "beneficiary": "0xfD98422fa15FFDa7513F9d17bed099Ffb74Ce0A0",
+  "asset": "USDT",
+  "claimableRedeemRequest_shares": "5721485213216665306",
+  "escrow_ledger_amount": 8482058,
+  "escrow_ledger_lockedTill": 1795761155,
+  "RedeemSettled_block": 26454633,
+  "RedeemSettled_tx": "0x386fdaf63f08e0a34d7aca87037c03c30ee36cc215519b5a8999759c5d5c5afc",
+  "RedeemSettled_assets": 7232058
+ },
+ "pause_manager_prank": "0xA37060f68ffb503172827Eb7b925a7611165A007",
+ "pause_manager_mask": "0x2000000000000000000000000000000000000000000000000000000000000011 (MEMBER|CORE_CURATOR_REGISTRAR|CORE_PAUSE_MANAGER)",
+ "live_globalPauseMask_at_fork": 0,
+ "escrow_usdc_balance_at_fork": 4827222,
+ "escrow_usdt_balance_at_fork": 8482058,
+ "poc": "UFarm/foundry/poc/Intent8225ClaimsPausedEscrowForkPoC.t.sol",
+ "poc_run": "forge test --fork-url https://ethereum-rpc.publicnode.com --fork-block-number 26654955 --match-path foundry/poc/Intent8225ClaimsPausedEscrowForkPoC.t.sol -vv -> 6/6 pass",
+ "measurement": "69473 of 69473 USDC (100%) paid by escrow.withdraw while globalPauseMask=1<<3 and vault.redeem reverts FlowPaused; second candidate 7232058 of 7232058 USDT",
+ "fact_id": 8238,
+ "report": "REPORT.md",
+ "artifacts": [
+  "forge_test_output.txt",
+  "state_scan.json",
+  "evidence_onchain.json",
+  "UFarm/foundry/poc/Intent8225ClaimsPausedEscrowForkPoC.t.sol"
+ ]
+}

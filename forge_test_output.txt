@@ -1,0 +1,36 @@
+No files changed, compilation skipped
+
+Ran 6 tests for foundry/poc/Intent8225ClaimsPausedEscrowForkPoC.t.sol:Intent8225ClaimsPausedEscrowForkPoC
+[PASS] test_Intent8225_01_live_state_preconditions() (gas: 122710)
+Logs:
+  escrow ledger amount (USDC 6dp): 69473
+  escrow ledger lockedTill: 0
+  PAUSE_MANAGER permissionMask: 14474011154664524427946373126085988481658748083205070504932198000989141205009
+
+[PASS] test_Intent8225_02_unpaused_vault_redeem_claim_succeeds_baseline() (gas: 201259)
+Logs:
+  released by vault.redeem: 69473
+
+[PASS] test_Intent8225_03_claims_paused_vault_redeem_reverts_FlowPaused() (gas: 135343)
+Logs:
+  vault.redeem revert: FlowPaused()
+
+[PASS] test_Intent8225_04_claims_paused_escrow_withdraw_pays_settled_redeem() (gas: 212439)
+Logs:
+  beneficiary USDC delta under CLAIMS_PAUSED: 69473
+  share of settled redeem paid out (basis points): 10000
+  claimed assets: 69473
+
+[PASS] test_Intent8225_05_escrow_operations_paused_blocks_withdraw_control() (gas: 114817)
+Logs:
+  escrow.withdraw revert: Unauthorized(address)
+
+[PASS] test_Intent8225_06_second_live_candidate_usdt_also_bypassed() (gas: 267794)
+Logs:
+  vault2 escrow ledger amount (USDT 6dp): 8482058
+  vault2 escrow ledger lockedTill: 1795761155
+  beneficiary2 USDT delta under CLAIMS_PAUSED: 7232058
+
+Suite result: ok. 6 passed; 0 failed; 0 skipped; finished in 11.88ms (21.42ms CPU time)
+
+Ran 1 test suite in 14.41ms (11.88ms CPU time): 6 tests passed, 0 failed, 0 skipped (6 total tests)
